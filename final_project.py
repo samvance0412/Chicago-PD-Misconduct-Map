@@ -1,6 +1,5 @@
 import folium
 import json
-import helpers
 import get_file
 import urllib
 import urllib.request
@@ -11,7 +10,7 @@ import pprint
 folium_map = folium.Map(
     location=[42.004583, -87.661406],
     zoom_start=13,
-    tiles="Stamen toner"   # Switch to "Stamen watercolor"
+    tiles="cartodbpositron"   # originally "Stamen toner"; Stamen's free tiles were retired in 2023
 )
 
 color_dict = {"NARCOTICS":'green', "ASSAULT":'red', "BATTERY":'black',
